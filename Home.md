@@ -13,7 +13,7 @@ per esportare il file markdown in altri formati, si può utilizzare [pandoc](htt
 
 ```
 [PDF]
-$ pandoc open_government_books.md -o open_government_books.docx
+$ pandoc open_government_books.md -o open_government_books.pdf
 [WORD]
 $ pandoc open_government_books.md -o open_government_books.docx
 [libreoffice/openoffice]
