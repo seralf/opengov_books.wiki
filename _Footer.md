@@ -1,1 +1,1 @@
-(la [discussione](https://groups.google.com/forum/#!topic/spaghettiopendata/KV43kStNNE4) relativa su spaghetti open data)
+(la [discussione](https://groups.google.com/forum/#!topic/spaghettiopendata/KV43kStNNE4) relativa su [spaghetti open data](https://groups.google.com/forum/#!topic/spaghettiopendata))
